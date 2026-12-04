@@ -12,4 +12,4 @@ El trabajo consiste en transformar el modelo de datos desnormalizado en un esque
 - **Actualizacion y eliminacion de datos (`UPDATE`, `DELETE`):** Modificacion controlada del estado de reservas y tarifas de habitaciones, y eliminacion puntual de registros en `Consumo` manteniendo la coherencia del modelo.
 
 
-<img width="263" height="76" alt="8" src="https://github.com/user-attachments/assets/b68007d8-6cd8-4953-a7fe-0476eadbf117" />
+<img width="297" height="77" alt="7" src="https://github.com/user-attachments/assets/4f0909f6-300f-4a0b-808f-258afac24c18" />
