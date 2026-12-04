@@ -11,3 +11,5 @@ El trabajo consiste en transformar el modelo de datos desnormalizado en un esque
 - **Consultas, filtros y ordenamientos (`SELECT`, `WHERE`, `DISTINCT`, `ORDER BY`):** Recuperacion de registros con seleccion de columnas, alias (`AS`), valores unicos (`DISTINCT`), condiciones logicas (`AND`), busqueda por patrones (`LIKE`), comprobacion de nulos (`IS NOT NULL`) y ordenamiento ascendente (`ASC`) y descendente (`DESC`).
 - **Actualizacion y eliminacion de datos (`UPDATE`, `DELETE`):** Modificacion controlada del estado de reservas y tarifas de habitaciones, y eliminacion puntual de registros en `Consumo` manteniendo la coherencia del modelo.
 
+
+<img width="263" height="76" alt="8" src="https://github.com/user-attachments/assets/b68007d8-6cd8-4953-a7fe-0476eadbf117" />
